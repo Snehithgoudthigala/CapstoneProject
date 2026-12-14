@@ -1,0 +1,9 @@
+.DS_Store
+/node_modules/
+
+# React Router
+/.react-router/
+/build/
+
+# Local dev fallback storage
+/.create-dev-data.json
